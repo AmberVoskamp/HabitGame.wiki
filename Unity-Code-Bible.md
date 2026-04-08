@@ -4,8 +4,18 @@ This document serves as the primary technical roadmap for all developers. By fol
 
 ## Naming convention
 
-| **public** | **camelCase** | **nameExample** |
+| **Element** | **Convention** | **Example** |
 | :--- | :----: | ---: |
-| private | _camelCase | _nameExample |
-| [SerializeField] private | m_camelCase | m_nameExample |
-| public static | PascalCase | NameExample |
+| Classes / Methods | PascalCase | `PlayerController`|
+| Enum / Structs | PascalCase | `PlayerLevel`|
+| Methods | PascalCase | `CalculateDamage()` |
+| Public Variables | PascalCase| `CurrentHealth` |
+| Private Variables | camelCase + prefix | `_moveSpeed` |
+| Local Variables | camelCase | `targetPosition` |
+| Constants | SCREAMING_SNAKE | `MAX_INVENTORY_SIZE` |
+
+### ⚠️Naming convention don'ts 
+- Don't abbreviate
+- Avoid vague names
+- Be specific
+- Be consistent
