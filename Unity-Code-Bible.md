@@ -2,6 +2,10 @@ Welcome to the official Unity Code Bible for the Habit Game project.
 
 This document serves as the primary technical roadmap for all developers. By following these guidelines, we ensure that our codebase remains clean, readable, and maintainable—qualities that are essential for a long-term research project.
 
+## The Rule of Three
+**The Rule of Three:**
+If you write the same logic **twice**, copy-paste is fine. If you write it a **third time**, it must be refactored into its own method or class.
+
 ## Naming convention
 
 | **Element** | **Convention** | **Example** |
