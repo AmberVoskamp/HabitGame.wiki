@@ -4,7 +4,7 @@ This document serves as the primary technical roadmap for all developers. By fol
 
 ## The Rule of Three
 **The Rule of Three:**
-If you write the same logic **twice**, copy-paste is fine. If you write it a **third time**, it must be refactored into its own method or class.
+> If you write the same logic **twice**, copy-paste is fine. If you write it a **third time**, it must be refactored into its own method or class.
 
 ## Naming convention
 
