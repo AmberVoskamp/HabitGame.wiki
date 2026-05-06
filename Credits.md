@@ -1,11 +1,11 @@
 # Credits
 
-Art
+## Art
 * https://pixel-poem.itch.io/dungeon-assetpuck
 * https://catdev-pixelarts.itch.io/catdevs-exotics-swords
 
-Sounds
+## Sounds
 * https://leohpaz.itch.io/minifantasy-dungeon-sfx-pack
 
-Programming
+## Programming
 * (Me) Amber Voskamp
