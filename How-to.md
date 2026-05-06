@@ -1,3 +1,4 @@
 - How to add a new phase
 - How to create a boss
+- How to use the Json explorer
 - How to ...
