@@ -1,0 +1,7 @@
+# Credits
+
+Art
+
+Sounds
+
+Programming
