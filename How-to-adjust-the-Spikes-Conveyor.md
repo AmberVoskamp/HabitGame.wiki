@@ -31,3 +31,30 @@ The result would look something like this:
 # Adjusting the conveyor settings
 The spike conveyor has a few settings to change how and when the spikes show up. We already went over the "Spikes in row" and "Spikes rows" so we will skip them here.
 
+The first settings are the time settings, this controls when the spike will be up and when it will go down. 
+
+- Spike move next time
+> This is the time in seconds that the conveyor waits before the next spike goes up
+- Spikes up seconds
+> This is the time a spike will stay up before going down 
+
+Then we have the difficulty settings. These go from 0 - 4, with zero being the easiest. This way, we can make it a bit more difficult for players who are good at this. 
+In each difficulty setting are:
+- Open Space
+> This is how many spikes are being kept down for each row. 
+- Spawn every row
+> This says how many rows are between the spike rows
+
+These are all the settings that can be used to adjust the spike conveyor.
+
+If you want to update the damage the spikes do, that is now in the Peak prefab in the spikes script. Here you find a value called Damage
+
+# Updating the spike images
+When you want to update the spike image, you can find the sprite renderer in the Peak prefab. Here you can find the Spikes script, where you can set the up and down sprite for the spikes. 
+
+Back in the spikes conveyor you can see the Spawn Rows Y Distance which is the distance it will put between every spike (in this case peak) as the peaks are 16 pixel in width the distance is set to -0.16. So when you update the image to a different size you should adjust this accordingly.
+
+<img width="16" height="16" alt="peaks_1" src="https://github.com/user-attachments/assets/bea7ed78-0ee8-47c2-b608-54d531700286" />
+
+
+
