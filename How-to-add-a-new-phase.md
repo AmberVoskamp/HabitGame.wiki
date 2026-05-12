@@ -98,7 +98,8 @@ This last phase will be a boss room, so you will need to add or adjust the boss.
 
 ## Step 5: Adding the new phase into the phase cycle
 Now when you go and play your game you will find that your phase won't show up. This is because it isn't in the PhaseData yet.
-<img width="563" height="466" alt="image" src="https://github.com/user-attachments/assets/422501e8-cf8a-4eef-911a-2ea114560507" />
+
+<img width="394" height="326" alt="image" src="https://github.com/user-attachments/assets/422501e8-cf8a-4eef-911a-2ea114560507" />
 
 The PhaseData is where we collect all the phases we wan't to use. Phase 1 and 3 have a list where you can add a new phase. Phase 2 only has one possible phase as this will always be the same.
 
@@ -108,4 +109,4 @@ For phase 3 it will in in order. The Element 0 will be the first boss the player
 
 When you add your phase you should put your newly created prefab in the Phase and adjust the Phase Time to how long it would take a player to finish that phase. 
 
-<img width="563" height="466" alt="image" src="https://github.com/user-attachments/assets/f5cb7a49-3742-4148-8dd3-9dc29a12c7c7" />
+<img width="394" height="326" alt="image" src="https://github.com/user-attachments/assets/f5cb7a49-3742-4148-8dd3-9dc29a12c7c7" />
