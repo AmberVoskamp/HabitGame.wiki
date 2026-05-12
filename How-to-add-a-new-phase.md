@@ -86,8 +86,8 @@ An entrance looks a lot like a exit. But needs to be referenced in the Phase so 
 Now that we have the basic phase set-up you can do some phase specific set-up.
 
 ### Phase 1
-We are already pretty far with phase one the only thing we need to adjust is the Spike Conveyor.
-(Link to how to adjust the spike conveyor)
+We are already pretty far with phase one the only thing we need to adjust is the Spike Conveyor. 
+[How to adjust the spike conveyor](https://github.com/AmberVoskamp/HabitGame/wiki/How-to-adjust-the-Spikes-Conveyor)
 
 ### Phase 2
 If you are making a new Phase 2, you can move the MinigameOpen object to another location if needed. This phase also has an object called WalkData. This records the walking data of the player from entrance to exit. 
