@@ -1,0 +1,33 @@
+Let's adjust the Spikes Conveyor to your liking! 
+
+# Placing the spikes
+This part is a continuation of the [How to add a new phase](https://github.com/AmberVoskamp/HabitGame/wiki/How-to-add-a-new-phase) page. Make sure you followed the _How to add a new phase_ to the end before adjusting the spikes (also do step 5). 
+To test whether the spikes are set correctly, we will adjust the PhaseData. We only want the current phase we are working on in the Phase 1 list. This will make sure we only get our new phase 1 every time we start playing. 
+
+<img width="387" height="228" alt="image" src="https://github.com/user-attachments/assets/30921dda-ab10-45c6-a63c-f1736cdcb34d" />
+
+This is how the scene will look in play mode
+
+<img width="382" height="589" alt="image" src="https://github.com/user-attachments/assets/406205dc-7ef8-44bf-b108-84bbcfe25a41" />
+
+This will already work the way we want. But what if we wanted two spike conveyors to give the player a bit of breathing room before they hit the wall. 
+So the current spike conveyor will be the top one near the exit lets adjust this!
+
+There are two values in the spikes conveyor you will need to adjust the size of the spike conveyor:
+- Spikes in row
+> The spikes that show up horizontally
+- Spikes rows
+> The number of rows that will be created vertically
+
+For this change, I counted that it will be about 15 spike rows for the top part. Going into play mode, it now looks like this.
+
+<img width="406" height="460" alt="image" src="https://github.com/user-attachments/assets/c7757b39-41f0-4c7c-b11b-608c6bf0cdc5" />
+
+Now I am going to copy this spike conveyor and move it down so it will be flush with the wall. I also made this one 20 spike rows because it has a bit more space.
+The result would look something like this:
+
+<img width="321" height="735" alt="image" src="https://github.com/user-attachments/assets/a0710a6d-d4e3-404a-92a1-e3aefda0ba46" />
+
+# Adjusting the conveyor settings
+The spike conveyor has a few settings to change how and when the spikes show up. We already went over the "Spikes in row" and "Spikes rows" so we will skip them here.
+
