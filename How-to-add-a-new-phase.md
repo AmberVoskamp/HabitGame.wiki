@@ -93,7 +93,7 @@ We are already pretty far with phase one the only thing we need to adjust is the
 If you are making a new Phase 2, you can move the MinigameOpen object to another location if needed. This phase also has an object called WalkData. This records the walking data of the player from entrance to exit. 
 If you want to know more about walking data: (link to page about walking data)
 
-## Phase 3
+### Phase 3
 This last phase will be a boss room, so you will need to add or adjust the boss. Here is a page specific to the boss: How to create a boss.
 
 ## Step 5: Adding the new phase into the phase cycle
