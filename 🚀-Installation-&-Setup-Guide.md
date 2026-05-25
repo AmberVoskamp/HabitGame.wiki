@@ -21,6 +21,8 @@ To get this project from github you can go to the `Code` page. Here you will see
 * **`Json-Explorer/`**: Python scripts used for analyzing game data and JSON outputs.
 * **`WebGame/`**: Pre-built WebGL files ready for browser deployment.
 
+<img width="127" height="124" alt="image" src="https://github.com/user-attachments/assets/06159fd0-e140-4ce7-93d7-fee5689a1c82" />
+
 Before continuing make sure you have these folders.
 
 # Game Client (Unity)
