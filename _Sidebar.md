@@ -1,5 +1,5 @@
 ### 🚀 Getting Started
-* [[Installation]]
+* [[🚀 Installation & Setup Guide]]
 * [[Requirements]]
 
 ### 🛠 How to
