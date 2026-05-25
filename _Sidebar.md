@@ -1,6 +1,5 @@
 ### 🚀 Getting Started
 * [[🚀 Installation & Setup Guide]]
-* [[Requirements]]
 
 ### 🛠 How to
 * [[How to add a new phase]]
