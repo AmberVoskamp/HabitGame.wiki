@@ -7,6 +7,7 @@
 * [[How to add a new phase]]
 * [[How to adjust the Spikes Conveyor]]
 * [[How to Create a new boss]]
+* [[How to change the Audio]]
 
 ### 📜 Other
 * [[Credits]]
